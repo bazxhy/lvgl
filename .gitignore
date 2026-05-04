@@ -1,0 +1,10 @@
+build/
+bin/
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.lib
+.DS_Store
+Thumbs.db
